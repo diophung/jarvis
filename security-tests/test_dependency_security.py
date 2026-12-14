@@ -137,6 +137,90 @@ class DependencySecurity(unittest.TestCase):
         for value in values:
             self.assertGreaterEqual(version(value), version("10.1.2"))
 
+    def test_resolved_ws_8(self):
+        versions = locked("ws", 8)
+        self.assertTrue(versions, "Missing ws 8.x")
+        for resolved in versions:
+            self.assertGreaterEqual(version(resolved), version("8.23.1"))
+
+    def test_resolved_cross_spawn_7(self):
+        versions = locked("cross-spawn", 7)
+        self.assertTrue(versions, "Missing cross-spawn 7.x")
+        for resolved in versions:
+            self.assertGreaterEqual(version(resolved), version("7.1.2"))
+
+    def test_resolved_source_map_js_1(self):
+        versions = locked("source-map-js", 1)
+        self.assertTrue(versions, "Missing source-map-js 1.x")
+        for resolved in versions:
+            self.assertGreaterEqual(version(resolved), version("1.2.4"))
+
+    def test_resolved_fastify_busboy_3(self):
+        versions = locked("@fastify/busboy", 3)
+        self.assertTrue(versions, "Missing @fastify/busboy 3.x")
+        for resolved in versions:
+            self.assertGreaterEqual(version(resolved), version("3.2.7"))
+
+    def test_resolved_postcss_selector_parser_6(self):
+        versions = locked("postcss-selector-parser", 6)
+        self.assertTrue(versions, "Missing postcss-selector-parser 6.x")
+        for resolved in versions:
+            self.assertGreaterEqual(version(resolved), version("6.1.6"))
+
+    def test_resolved_brace_expansion_5(self):
+        versions = locked("brace-expansion", 5)
+        self.assertTrue(versions, "Missing brace-expansion 5.x")
+        for resolved in versions:
+            self.assertGreaterEqual(version(resolved), version("5.0.12"))
+
+    def test_resolved_vitest_expect_4(self):
+        versions = locked("@vitest/expect", 4)
+        self.assertTrue(versions, "Missing @vitest/expect 4.x")
+        for resolved in versions:
+            self.assertGreaterEqual(version(resolved), version("4.1.12"))
+
+    def test_resolved_vitest_mocker_4(self):
+        versions = locked("@vitest/mocker", 4)
+        self.assertTrue(versions, "Missing @vitest/mocker 4.x")
+        for resolved in versions:
+            self.assertGreaterEqual(version(resolved), version("4.1.12"))
+
+    def test_resolved_vitest_pretty_format_4(self):
+        versions = locked("@vitest/pretty-format", 4)
+        self.assertTrue(versions, "Missing @vitest/pretty-format 4.x")
+        for resolved in versions:
+            self.assertGreaterEqual(version(resolved), version("4.1.12"))
+
+    def test_resolved_vitest_runner_4(self):
+        versions = locked("@vitest/runner", 4)
+        self.assertTrue(versions, "Missing @vitest/runner 4.x")
+        for resolved in versions:
+            self.assertGreaterEqual(version(resolved), version("4.1.12"))
+
+    def test_resolved_vitest_snapshot_4(self):
+        versions = locked("@vitest/snapshot", 4)
+        self.assertTrue(versions, "Missing @vitest/snapshot 4.x")
+        for resolved in versions:
+            self.assertGreaterEqual(version(resolved), version("4.1.12"))
+
+    def test_resolved_vitest_spy_4(self):
+        versions = locked("@vitest/spy", 4)
+        self.assertTrue(versions, "Missing @vitest/spy 4.x")
+        for resolved in versions:
+            self.assertGreaterEqual(version(resolved), version("4.1.12"))
+
+    def test_resolved_vitest_utils_4(self):
+        versions = locked("@vitest/utils", 4)
+        self.assertTrue(versions, "Missing @vitest/utils 4.x")
+        for resolved in versions:
+            self.assertGreaterEqual(version(resolved), version("4.1.12"))
+
+    def test_resolved_vitest_4(self):
+        versions = locked("vitest", 4)
+        self.assertTrue(versions, "Missing vitest 4.x")
+        for resolved in versions:
+            self.assertGreaterEqual(version(resolved), version("4.1.12"))
+
 
 if __name__ == "__main__":
     unittest.main()
